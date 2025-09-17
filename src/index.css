@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: hsl(210 36% 96%);
+    color: hsl(210 10% 15%);
+  }
+}
+
+@layer components {
+  .card {
+    background-color: hsl(0 0% 100%);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px hsla(210,10%,15%,0.08);
+  }
+  
+  .btn-primary {
+    background-color: hsl(220 89% 60%);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 200ms ease-out;
+  }
+  
+  .btn-primary:hover {
+    background-color: hsl(220 89% 55%);
+    transform: translateY(-1px);
+  }
+  
+  .btn-secondary {
+    background-color: hsl(190 65% 50%);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 200ms ease-out;
+  }
+  
+  .btn-secondary:hover {
+    background-color: hsl(190 65% 45%);
+    transform: translateY(-1px);
+  }
+}
